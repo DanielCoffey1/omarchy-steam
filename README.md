@@ -24,8 +24,16 @@ This adds the widget to the right side of the bar. Omit `--yes` to review the tr
 For installations managed by Omarchy, run the appropriate command below.
 
 ```bash
-omarchy plugin update daedra.steam
+omarchy plugin update danielcoffey1.steam
 ```
+
+```bash
+omarchy plugin remove danielcoffey1.steam
+```
+
+## Migrating from version 1.0.0
+
+The plugin ID changed in 1.1.0. If you installed version 1.0.0, remove the old widget with the command below and then run the install command above. Save any local edits first.
 
 ```bash
 omarchy plugin remove daedra.steam

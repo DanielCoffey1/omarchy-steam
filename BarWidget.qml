@@ -7,7 +7,7 @@ import qs.Ui
 
 BarWidget {
   id: root
-  moduleName: "daedra.steam"
+  moduleName: "danielcoffey1.steam"
   implicitWidth: button.implicitWidth
   implicitHeight: button.implicitHeight
   property bool popupOpen: false
@@ -24,7 +24,7 @@ BarWidget {
   }
   Process {
     id: scan
-    command: ["python3", Quickshell.env("HOME") + "/.config/omarchy/plugins/daedra.steam/games.py"]
+    command: ["python3", Quickshell.env("HOME") + "/.config/omarchy/plugins/danielcoffey1.steam/games.py"]
     stdout: StdioCollector {
       onStreamFinished: {
         try { const next = JSON.parse(text); if (JSON.stringify(root.games) !== JSON.stringify(next)) root.games = next; root.failed = false }

@@ -1,6 +1,6 @@
 {
- "schemaVersion":1,"id":"daedra.steam","name":"Steam Games","version":"1.0.0",
- "author":"daedra","description":"Launch games from local Steam libraries",
+ "schemaVersion":1,"id":"danielcoffey1.steam","name":"Steam Games","version":"1.1.0",
+ "author":"DanielCoffey1","description":"Launch games from local Steam libraries",
  "kinds":["bar-widget"],"entryPoints":{"barWidget":"BarWidget.qml"},
  "barWidget":{"displayName":"Steam Games","description":"Launch installed games","category":"Tools","allowMultiple":false,"defaultSection":"right"}
 }
